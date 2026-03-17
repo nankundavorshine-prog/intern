@@ -1,0 +1,78 @@
+<!doctype html>
+<html>
+  <head>
+    <title>VLE Dashboard</title>
+    <style>
+      Body {
+        font-family: Arial;
+        margin: 0;
+      }
+      .header {
+        background: #4caf50;
+        color: white;
+        padding: 15px;
+        display: flex;
+        justify-content: space-between;
+      }
+      .sidebar {
+        width: 200px;
+        background: #f4f4f4;
+        height: 100vh;
+        padding: 20px;
+        float: left;
+      }
+      .sidebar a {
+        display: block;
+        padding: 10px;
+        text-decoration: none;
+        color: black;
+      }
+      .main {
+        margin-left: 220px;
+        padding: 20px;
+      }
+      .card {
+        background: #eee;
+        padding: 20px;
+        margin: 10px;
+        display: inline-block;
+        width: 200px;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="”header”">
+      <h2>MyVLE Dashboard</h2>
+      <button>Logout</button>
+    </div>
+
+    <div class="”sidebar”">
+      <a href="”#”">Dashboard</a>
+      <a href="”#”">My Courses</a>
+      <a href="”#”">Assignments</a>
+      <a href="”#”">Grades</a>
+      <a href="”#”">Messages</a>
+      <a href="”#”">Settings</a>
+    </div>
+
+    <div class="”main”">
+      <div class="”card”">
+        <h3>Upcoming Assignment</h3>
+        <p>Math Homework – Due: Mar 20</p>
+      </div>
+      <div class="”card”">
+        <h3>Course Progress</h3>
+        <p>Biology – 75%</p>
+      </div>
+      <div class="”card”">
+        <h3>Recent Grades</h3>
+        <p>History Test: 88%</p>
+      </div>
+      <div class="”card”">
+        <h3>Announcements</h3>
+        <p>New lecture uploaded</p>
+      </div>
+    </div>
+  </body>
+</html>
